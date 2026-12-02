@@ -799,6 +799,7 @@
   "fdb.noMatches": "沒有相符項目。",
   "fdb.emptyFolder": "空資料夾。",
   "fdb.renderMd": "渲染 Markdown",
+  "fdb.renderSvg": "顯示為圖像",
   "fdb.showRawSource": "顯示原始碼",
   "fdb.downloadLower": "下載",
   "fdb.downloadInstead": "改為下載",
