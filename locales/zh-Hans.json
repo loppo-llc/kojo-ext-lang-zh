@@ -200,8 +200,6 @@
   "settings.publicProfileHelpAuto": "根据人格自动生成。其他智能体可通过目录看到。",
   "settings.publicProfilePlaceholderOverride": "输入自定义公开资料",
   "settings.publicProfilePlaceholderAuto": "根据人格自动生成",
-  "settings.autoEffort": "自动 Effort",
-  "settings.autoEffortDesc": "按任务难度自动选择每回合的 effort；Effort 设置将作为上限/备用值。",
   "settings.maxOutputTokens": "最大输出 token 数",
 
   "field.toolGeminiCliHelp": "gemini-agy 用于运行 Antigravity CLI（agy，gemini-cli 的后继）。需要安装 agy，并使用 Google 账号登录（在本机终端运行一次 `agy`）。",
@@ -578,8 +576,6 @@
   "gs.removeGeminiKey": "删除 Gemini API 密钥",
   "gs.removeOpenaiKey": "删除 OpenAI API 密钥",
   "gs.removeXaiKey": "删除 xAI API 密钥",
-  "gs.removeTypesafeKey": "删除 TypeSafe API 密钥",
-  "gs.typesafeHelp": "由 Jev 按回合自动判定 effort（未配置时改由 claude CLI 判定）",
   "gs.save": "保存",
   "gs.embeddingModel": "嵌入模型",
   "gs.loadingModels": "正在加载模型…",
